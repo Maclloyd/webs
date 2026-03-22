@@ -1,0 +1,138 @@
+/* General Reset */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+  transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition for theme */
+} /*[cite: 4] */
+
+header {
+  background: #004080;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+} /*[cite: 4] */
+
+nav {
+  margin-top: 10px;
+} /*[cite: 4] */
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+} /*[cite: 4] */
+
+nav a:hover {
+  text-decoration: underline;
+} /*[cite: 4] */
+
+main {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+} /*[cite: 4] */
+
+h1, h2 {
+  color: #004080;
+} /*[cite: 4] */
+
+footer {
+  text-align: center;
+  background: #004080;
+  color: white;
+  padding: 10px;
+  margin-top: 20px;
+} /*[cite: 4] */
+
+/* UI Buttons */
+.btn {
+  background-color: #e0e0e0;
+  color: #333;
+  border: none;
+  padding: 8px 15px;
+  margin: 10px 0;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #cccccc;
+}
+
+/* Forms */
+.form-group {
+  margin-bottom: 10px;
+}
+
+.form-group label {
+  display: block;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+/* Level 2: Dark Mode Theme Styles */
+body.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+body.dark-mode header, 
+body.dark-mode footer {
+  background: #0d1b2a;
+}
+
+body.dark-mode h1, 
+body.dark-mode h2, 
+body.dark-mode h3 {
+  color: #66b2ff;
+}
+
+body.dark-mode .btn {
+  background-color: #333;
+  color: white;
+}
+
+/* Level 2: Mobile Hamburger Menu Styles */
+.hamburger {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 4px;
+  position: absolute;
+  top: 25px;
+  right: 20px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+}
+
+@media (max-width: 600px) {
+  .hamburger {
+    display: flex;
+  }
+  nav {
+    display: none; /* Hidden by default on mobile */
+    flex-direction: column;
+    margin-top: 20px;
+  }
+  nav.active {
+    display: flex; /* Shown when toggled */
+  }
+  nav a {
+    margin: 5px 0;
+  }
+}

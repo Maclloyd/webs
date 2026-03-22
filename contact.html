@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - Faculty of Medicine UZ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Contact Us</h1>
+    <button id="theme-toggle" class="btn">Toggle Dark Mode</button>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+    <nav id="nav-menu">
+      <a href="index.html">Home</a>
+      <a href="departments.html">Departments</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Faculty of Medicine & Health Sciences</h2>
+    <p><strong>Address:</strong> P.O. Box MP 167, Mount Pleasant, Harare, Zimbabwe</p> <!--[cite: 1] -->
+    <p><strong>Email:</strong> infor@medsch.uz.ac.zw</p> <!--[cite: 1] -->
+    <p><strong>Phone:</strong> +263 4 303211</p> <!--[cite: 1] -->
+    
+    <hr>
+    
+    <!-- Level 2: Form Handling -->
+    <h3>Send us a message</h3>
+    <form id="contact-form">
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+      </div>
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+      </div>
+      <button type="submit" class="btn">Submit</button>
+    </form>
+    <!-- Dynamic feedback message container -->
+    <div id="form-feedback" style="margin-top: 10px; font-weight: bold;"></div>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 University of Zimbabwe - Faculty of Medicine & Health Sciences</p>
+  </footer>
+</body>
+</html>
